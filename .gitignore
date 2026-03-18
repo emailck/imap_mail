@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.swp
+
+.outlook_refresh_tokens.json
+*.db
